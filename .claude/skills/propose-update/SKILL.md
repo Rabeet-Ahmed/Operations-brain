@@ -5,14 +5,14 @@ description: Use whenever someone wants to add, change or remove anything in the
 
 # Propose a brain update
 
-Rules of the brain: [CLAUDE.md](../../../CLAUDE.md). This skill only writes to `system-updates/pending/`. Brain status `setup` → skip this skill and edit directly ([rule 7](../../../CLAUDE.md)).
+Rules of the brain: [CLAUDE.md](../../../CLAUDE.md). This skill only writes to `system-updates/pending/`. Brain status `setup` → use the setup-brain skill instead.
 
 ## Steps
 1. **Understand the change.** What, why, and who is asking. Ask one short question if unclear.
 2. **Check existing proposals.** Already in `pending/` → add to that one. Already in `rejected/` → tell the person why it was rejected; continue only if they still want to.
 3. **Find the single home.** Search the brain for where this already lives.
    - Already written somewhere → change it there; other files keep linking.
-   - New → pick the lowest layer it applies to (company → department → workflow). Rarely needed detail → that area's `references/`.
+   - New → pick the narrowest layer that covers everywhere it applies (company → department → workflow). Rarely needed detail → that area's `references/`.
    - New department or workflow → see **New department / workflow** below.
 4. **Check impact.**
    - Conflicts with a higher layer → flag it in the proposal; don't work around it.

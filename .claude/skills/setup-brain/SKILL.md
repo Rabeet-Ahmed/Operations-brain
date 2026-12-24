@@ -1,0 +1,38 @@
+---
+name: setup-brain
+description: Use when someone wants to set up, fill in, start or continue setting up the brain, or says setup is done / go live. Interviews the person and fills the company, department and workflow files directly while the brain is in setup mode, then switches it to live.
+---
+
+# Set up the brain
+
+Rules of the brain: [CLAUDE.md](../../../CLAUDE.md). Runs only while `Brain status: setup`. Status `live` → stop; changes go through the propose-update skill.
+
+## Steps
+1. **Check progress.** Scan brain files for `<placeholder>` text. Show what's done and what's left, then resume from the first unfinished step. Nothing filled → start at step 2.
+2. **Company.** Fill [company/overview.md](../../../company/overview.md) section by section.
+3. **Departments.** Confirm which departments the company has.
+   - Unused → delete its folder and its row in the overview's Departments table.
+   - Missing → copy [departments/_template/](../../../departments/_template/), add a row to the Departments table.
+   - Fill each `department-profile.md` section by section.
+4. **Workflows.** Per department: list its main workflows (name + trigger) first, then fill each one from the [workflow template](../../../departments/_template/workflows/_template/workflow.md) and add it to the department's Workflows table.
+5. **Review.**
+   - Every link resolves; every `references/` file is listed in its References table.
+   - Every escalation role exists in a Team & roles table.
+   - No fact written in two places.
+   - List files still holding `<placeholder>` text.
+6. **Go live**, only when the person says setup is done:
+   - Show the remaining placeholders and what going live means: every change needs a proposal, and `.claude/` is locked for Claude. Ask to confirm.
+   - Then follow [rule 7](../../../CLAUDE.md): set `Brain status: live`, add the "Setup complete" row to the [change log](../../../system-updates/change-log.md) with who confirmed it.
+
+## How to interview
+- Ask a few questions at a time, one section at a time. Write each section as soon as it's answered.
+- Accept pasted material (SOPs, handbooks, docs): extract what fits, show where it goes, write after a yes.
+- Use roles, not people's names, for Owner and escalation.
+- Set `Owner` and `Last reviewed` (today) on every file you fill.
+
+## Rules
+- Write only what the person says or confirms. Don't know → leave the `<placeholder>`; move on.
+- Put each fact in one file, at the narrowest layer that covers everywhere it applies (company → department → workflow). Everywhere else, link to it.
+- Detail needed only sometimes → that area's `references/`, listed in its References table.
+- Keep the files' format: short lines, tables, no essays.
+- Never fill in files starting with `_`.
