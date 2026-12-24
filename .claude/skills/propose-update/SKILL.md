@@ -18,7 +18,7 @@ Rules of the brain: [CLAUDE.md](../../../CLAUDE.md). This skill only writes to `
    - Conflicts with a higher layer → flag it in the proposal; don't work around it.
    - List every file touched: the home file, files that should link to it, References tables, the Departments table in the overview, the department's Workflows table.
    - Any copied text found elsewhere → propose replacing it with a link.
-5. **Write the proposal.** Copy [_template-proposal.md](../../../system-updates/_template-proposal.md) to `system-updates/pending/YYYY-MM-DD-short-slug.md`. Fill it in, `Status: pending`. List Files affected as paths from the brain root (e.g. `departments/sales/department-profile.md`); the [guard](../../hooks/brain-guard.sh) uses them.
+5. **Write the proposal.** Copy [_template-proposal.md](../../../system-updates/_template-proposal.md) to `system-updates/pending/YYYY-MM-DD-short-slug.md`. Fill it in, `Status: pending`. List Files affected as paths from the brain root (e.g. `departments/<name>/department-profile.md`); the [guard](../../hooks/brain-guard.sh) uses them.
 6. **Report back.** One line: what's proposed, the proposal link, and who should approve (the affected file's `Owner`).
 
 ## New department / workflow

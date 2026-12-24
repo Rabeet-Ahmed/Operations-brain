@@ -24,10 +24,7 @@ Apply to every department and workflow.
 ## Departments
 | Department | Profile |
 |---|---|
-| Finance | [profile](../departments/finance/department-profile.md) |
-| Marketing | [profile](../departments/marketing/department-profile.md) |
-| Operations | [profile](../departments/operations/department-profile.md) |
-| Sales | [profile](../departments/sales/department-profile.md) |
+| <department> | [profile](../departments/<name>/department-profile.md) |
 
 ## References
 | File | Use when |

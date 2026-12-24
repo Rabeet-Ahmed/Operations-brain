@@ -10,10 +10,10 @@ Rules of the brain: [CLAUDE.md](../../../CLAUDE.md). Runs only while `Brain stat
 ## Steps
 1. **Check progress.** Scan brain files for `<placeholder>` text. Show what's done and what's left, then resume from the first unfinished step. Nothing filled → start at step 2.
 2. **Company.** Fill [company/overview.md](../../../company/overview.md) section by section.
-3. **Departments.** Confirm which departments the company has.
-   - Unused → delete its folder and its row in the overview's Departments table.
-   - Missing → copy [departments/_template/](../../../departments/_template/), add a row to the Departments table.
-   - Fill each `department-profile.md` section by section.
+3. **Departments.** Ask what departments the company has. For each:
+   - Copy [departments/_template/](../../../departments/_template/) to `departments/<name>/` (lowercase, hyphens).
+   - Add its row to the overview's Departments table, replacing the placeholder row.
+   - Fill its `department-profile.md` section by section.
 4. **Workflows.** Per department: list its main workflows (name + trigger) first, then fill each one from the [workflow template](../../../departments/_template/workflows/_template/workflow.md) and add it to the department's Workflows table.
 5. **Review.**
    - Every link resolves; every `references/` file is listed in its References table.
@@ -25,6 +25,7 @@ Rules of the brain: [CLAUDE.md](../../../CLAUDE.md). Runs only while `Brain stat
    - Then follow [rule 7](../../../CLAUDE.md): set `Brain status: live`, add the "Setup complete" row to the [change log](../../../system-updates/change-log.md) with who confirmed it.
 
 ## How to interview
+- Start from zero. Never suggest or assume company facts (departments, roles, tools, workflows); ask. Example answers only if the person asks for them.
 - Ask a few questions at a time, one section at a time. Write each section as soon as it's answered.
 - Accept pasted material (SOPs, handbooks, docs): extract what fits, show where it goes, write after a yes.
 - Use roles, not people's names, for Owner and escalation.
