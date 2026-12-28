@@ -15,11 +15,31 @@ Answers come only from what your company has written down, and each one names it
 
 ## Getting started
 
-**You need:** [Claude Code](https://claude.com/claude-code) and someone who knows how the company works.
+You don't need to know GitHub or write any code. Claude does the technical part.
 
-1. Download or clone this folder.
-2. Open it in Claude Code.
-3. Say **"set up the brain"**.
+**You need:** the [Claude desktop app](https://claude.com/download), a paid Claude plan, and someone who knows how the company works.
+
+### Step 1: Create a folder
+
+Make a new, empty folder on your computer, for example **Operations-brain** in Documents.
+
+### Step 2: Open it in Claude Code
+
+Open the Claude app, go to the **Code** tab and choose the folder you just made.
+
+### Step 3: Paste this message
+
+```text
+Set up the Operations Brain in this folder from https://github.com/Rabeet-Ahmed/Operations-brain
+
+Download the repo as a ZIP, not with git clone. Put its contents directly into this folder, not a subfolder, and include the hidden .claude folder. Keep any files already here. I'm not technical, so handle the technical steps for me.
+
+Then read CLAUDE.md and .claude/skills/setup-brain/SKILL.md, and start the setup interview with me.
+```
+
+If Claude asks for permission to download or create files, read the request and approve it.
+
+### Step 4: Answer the questions
 
 Claude interviews you a few questions at a time and fills in the files:
 
@@ -27,7 +47,13 @@ Claude interviews you a few questions at a time and fills in the files:
 2. **Departments:** roles, responsibilities, tools and rules
 3. **Workflows:** triggers, steps, exceptions and escalation
 
-You can paste in existing SOPs and handbooks, and stop or continue at any time. When you're finished, say **"setup is done"**. The brain goes live, and every change is recorded from then on.
+- **Have documents already?** Paste in your SOPs or handbooks.
+- **Don't know an answer?** Say so and move on.
+- **Need a break?** Stop any time. Open the same folder in Claude Code later and say "continue setting up the brain".
+
+### Step 5: Go live
+
+When you're finished, say **"setup is done"**. The brain goes live, and every change is recorded from then on.
 
 ## How it's organized
 
