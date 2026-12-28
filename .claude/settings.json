@@ -1,15 +1,5 @@
 {
   "permissions": {
     "allow": ["Read", "Glob", "Grep"]
-  },
-  "hooks": {
-    "PreToolUse": [
-      {
-        "matcher": "Edit|Write|MultiEdit|NotebookEdit|Bash|PowerShell",
-        "hooks": [
-          { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/brain-guard.sh\"" }
-        ]
-      }
-    ]
   }
 }

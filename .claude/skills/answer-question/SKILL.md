@@ -5,25 +5,24 @@ description: Use for ANY question or request about the company — how something
 
 # Answer a question from the brain
 
-Rules of the brain: [CLAUDE.md](../../../CLAUDE.md). This skill only reads; it never edits files.
+Rules of the brain: [CLAUDE.md](../../../CLAUDE.md). This skill only reads brain files; the one file it may write is open questions.
 
 ## Steps
-1. **Identify scope.** Company-wide, a department, or a specific workflow?
-2. **Read top-down.** [company/overview.md](../../../company/overview.md) → relevant `department-profile.md` → relevant `workflow.md`. Open a `references/` file only if its main file's References table points to it for this question.
-3. **Follow links** to where a rule or number is defined. Quote that source, not a copy.
-4. **Check layers.** If files disagree, the higher layer wins. Say so and flag the conflict.
-5. **Answer.**
+
+1. **Find the file.** Read [company/overview.md](../../../company/overview.md), then the relevant `department-profile.md` and `workflow.md`. Open a `references/` file only if its References table points to it. Never use files starting with `_`.
+2. **Find the lines** that answer the question. Follow links to where a rule is defined. If files disagree, the higher layer wins; flag it.
+3. **Answer** from those lines only.
 
 ## Answer format
-- Direct answer first, 1–3 lines.
-- Steps (numbered) only if the question is "how do I…".
-- Owner / escalation role if relevant.
-- **Sources:** links to the exact files (and section) used.
+
+- Be direct, concise, and clear. No fluff.
+- **Sources:** file and section.
 
 ## Rules
-- Answer only from brain files. Never fill gaps with guesses or general knowledge presented as company fact.
-- Not in the brain, or only `<placeholder>` text: say "Not documented in the brain yet", name the file where it should live and its owner, and offer to create a proposal (propose-update skill).
-- If general advice helps, give it separately, labeled **"Not from the brain:"**.
-- Ambiguous question (e.g. matches two workflows): ask one short clarifying question, or answer both, labeled.
-- Mention the `Last reviewed` date when the answer depends on a number, policy or deadline.
-- Files starting with `_` are templates: never use them as answers.
+
+- Answer only the question asked.
+- Use only what is written in the brain. Add nothing: no advice, suggestions, examples, general knowledge or assumptions.
+- Stay close to the brain's wording.
+- Brain answers it, fully or partly → give that answer and stop. Don't mention what's missing; don't offer to log anything.
+- Nothing in the brain answers it → say "Not documented in the Company Brain." and offer to log the question in [open questions](../../../system-updates/open-questions.md) for the file's owner. This is the only time to offer.
+- Ask a clarifying question only if you can't answer without it.

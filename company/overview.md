@@ -17,9 +17,9 @@ Apply to every department and workflow.
 - <rule>
 
 ## Company-wide tools
-| Tool | Used for | Owner |
-|---|---|---|
-| <tool> | <purpose> | <role> |
+| Tool | Used for
+|---|---|
+| <tool> | <purpose> |
 
 ## Departments
 | Department | Profile |
